@@ -14,6 +14,7 @@ def end():
     elif exit.lower()=="yes":
         restart()
         qu.match()
+        end()
     
     else:
         print("Thank you for playing with us")
