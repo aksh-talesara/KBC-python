@@ -2,11 +2,11 @@ import questions as qu
 
 start= (input("Hello welcome to KBC! \nThere will be 5 questions each of 1000rs \nSo before we start may I know your name?"))
 def restart():
-    print("So",start.capitalize(),"here is your first question!!\n ")
+    print(f"So {start.capitalize()} here is your first question!!\n ")
 restart()
 qu.match()
 
-def end():
+def choice():
     exit = input("Do you want to play again? (Enter \"Y/Yes\" to restart or enter any other key to exit)")
     if exit.lower()=="y":
         restart()
@@ -14,9 +14,8 @@ def end():
     elif exit.lower()=="yes":
         restart()
         qu.match()
-        end()
+        choice()
     
     else:
         print("Thank you for playing with us")
-
-end()
+choice()
